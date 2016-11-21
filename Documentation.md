@@ -83,3 +83,47 @@ document.body.appendChild(cat.getElement());
 cat.name.html("Fluffy");
 ```
 Because of the span with `prop="name"`, the `cat.name` property now corresponds to that element. But it doesn't point to the DOM element directly, but to the JundarEl that is wrapping that DOM element. That's why we can use the handy `html(string)` function to set the element's innerHTML.
+
+So this covers the basics of how to create components, it but doesn't show how to use components with each other. Next, we'll create a second component to use our Cat component with. To do this, let's create a CoolPerson component as we know that all cool people have cats. The cool person will just have a name and a cat.
+
+```javascript
+//The person component
+function CoolPerson(props)
+{
+    //Assign properties
+    this.props = props;
+
+    //The person's name
+    this.name = null;
+
+    //The cat component
+    this.cat = null;
+
+    //Build the cat
+    this.build();
+}
+
+//Inherits from JundarEl
+CoolPerson.prototype = Object.create(JundarEl.prototype);
+
+//Gets the layout of a person
+CoolPerson.prototype.getLayout = function(){
+    return(
+        `<span class="person">
+            I'm a person. My name is 
+            <span prop="name">${this.props.name}</span>.
+            Since I'm cool, I have a cat. This is my cat:<br>
+            ${this.props.cat.html()}
+        </span>`
+    );
+};
+
+//Create the cat component
+let mrWhiskers = new Cat({name: "Mr. Whiskers"});
+
+//Create the person component with their cat
+let person = new CoolPerson({name: "Bob", cat: mrWhiskers});
+
+//Render the person
+document.body.appendChild(person.getElement());
+```

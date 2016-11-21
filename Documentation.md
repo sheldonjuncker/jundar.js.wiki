@@ -122,9 +122,9 @@ CoolPerson.prototype.getLayout = function(){
 let person = new CoolPerson({name: "Bob", catName: "Mr. Whiskers"});
 document.body.appendChild(person.getElement());
 ```
-Embedding one component in another is fairly straightforward. You use a `<Component />` tag and specify the type of component it is using it's class attribute. Just like any other DOM element, it's prop attribute associate's the component with the corresponding object property. And finally, any other attributes apart form class and prop will be passed as the property map when instantiating the component.
+Embedding one component in another is fairly straightforward. You use a `<Component />` tag and specify the name of the component it is using it's class attribute. Just like any other DOM element, it's prop attribute associate's the component with the corresponding object property. And finally, any other attributes apart form class and prop will be passed as the property map when instantiating the component.
 
-In this example, we passed to CoolPerson the necessary information to generate the Cat component, but what if we want to pass a Cat cat component directly? We can do that too and it's just as easy. We will still use a `<Component />` tag, but instead of assigning the name of the component to it's class attribute, will assign the name of the property corresponding to the passed component. In order for jundar.js to be able to distinguish between class and property names, you will need to put a ':' before the name of the property. Now we'll rewrite the above example so that we can directly pass a Cat component when creating a CoolPerson.
+In this example, we passed to CoolPerson the necessary information to generate the Cat component, but what if we want to pass a Cat component directly? We can do that too and it's just as easy. We will still use a `<Component />` tag, but instead of assigning the name of the component to it's class attribute, we will assign the name of the property corresponding to the passed component. In order for **jundar.js** to be able to distinguish between class and property names, you will need to put a ':' before the name of the property. Now we'll rewrite the above example so that we can directly pass a Cat component when creating a CoolPerson.
 
 ```javascript
 //The person component

@@ -11,7 +11,7 @@ Installing **jundar.js** is really easy. All you have to do is download the **ju
 
 To show you how simple and powerful **jundar.js** is, let's write a few simple components and render them. You'll need to created a blank HTML file and link it with **jundar.js**. You can use the test.html file as a starter template if you want.
 
-The first thing you'll want to do is to create a simple component class. It will need to inherit from the JundarEl class and will need to provide a method fur getting it's HTML layout. For example:
+The first thing you'll want to do is to create a simple component class. It will need to inherit from the `JundarEl` class and will need to provide a method fur getting it's HTML layout. For example:
 
 ```javascript
 //The cat component
@@ -99,7 +99,7 @@ function CoolPerson(props)
     //The cat component
     this.cat = null;
 
-    //Build the cat
+    //Build the person
     this.build();
 }
 

@@ -5,7 +5,7 @@ jundar.js is a small JavaScript library that is being designed to provide both a
 ##Installation
 Installing jundar.js is really easy. All you have to do is download the jundar.js file and include it as a script in your web pages. If more people start using the library, I'll take a look into hosting it on a CDN.
 
-##Introduction *with tutorial*
+##Introduction
 
 jundar.js is somewhat similar to React.js in that it uses class-based components that are initialized from a map of properties and that know how to render themselves. However, jundar.js is not a framework. It doesn't make you use JSX or Babel or anything other than pure JavaScript, although if you wanted to use those tools with jundar.js, you certainly could. 
 
@@ -164,3 +164,8 @@ let person = new CoolPerson({name: "Bob", cat: mrWhiskers});
 document.body.appendChild(person.getElement());
 ```
 That's it for the introduction to **jundar.js**. As you can see it's simple, straightforward, and powerful. While there is more that **jundar.js** can do, what you have just seen is the heart of the library.
+
+##Compatibility
+**jundar.js** is built using ES6 features and thus it won't natively work in every web browser. But there are a lot of tools out there that will compile ES6 into earlier versions of the standard in such a way as to not affect the usage of the library while making it work in even the crappiest of browsers (hint: IE).
+
+I have been developing this library in the latest version of Opera and everything works fine. I have not tested it yet in any other browsers, except for IE 11 in which it emphatically will not work. I imagine that it will work fine in the latest versions of Chrome and Firefox.

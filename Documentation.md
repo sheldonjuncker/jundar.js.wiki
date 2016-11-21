@@ -82,3 +82,4 @@ document.body.appendChild(cat.getElement());
 //But let's change the cat's name
 cat.name.html("Fluffy");
 ```
+Because of the span with `prop="name"`, the `cat.name` property now corresponds to that element. But it doesn't point to the DOM element directly, but to the JundarEl that is wrapping that DOM element. That's why we can use the handy `html(string)` function to set the element's innerHTML.

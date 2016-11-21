@@ -52,3 +52,33 @@ Cat.prototype.getLayout = function(){
 let cat = new Cat({name: "Mr. Whiskers"});
 document.body.appendChild(cat.getElement());
 ```
+This is pretty cool, but it doesn't give us a way of modifying a cat's name later on. Changing the value of an object's property won't cause the element to be rerendered. Fortunately, jundar.js provides a way to manipulate DOM elements as object properties. Any HTML element in the object's layout string can have a "prop" attribute which will assign the JundarEl corresponding to that element to the object property whose name is the value of the "prop" attribute.
+
+That sounds complicated, but it's really quite simple. The following example will show how to give the Cat object a "name" property and link that property with the DOM element that contains the cat's name.
+
+```javascript
+function Cat(props)
+{
+    ...
+    //This will be the JundarEl that corresponds to the cat's name element in the DOM
+    this.name = null;
+    ...
+}
+
+Cat.prototype.getLayout = function(){
+    return(
+        `<span class="cat">
+            I'm a cat. My name is 
+            <span prop="name">${this.props.name}</span>
+        </span>`
+    );
+};
+
+
+//Render a cat with a name
+let cat = new Cat({name: "Mr. Whiskers"});
+document.body.appendChild(cat.getElement());
+
+//But let's change the cat's name
+cat.name.html("Fluffy");
+```

@@ -122,3 +122,4 @@ CoolPerson.prototype.getLayout = function(){
 let person = new CoolPerson({name: "Bob", catName: "Mr. Whiskers"});
 document.body.appendChild(person.getElement());
 ```
+Embedding one component in another is fairly straightforward. You use a `<Component />` tag and specify the type of component it is using it's class attribute. Just like any other DOM element, it's prop attribute associate's with the corresponding object property. And finally, any other attributes apart form class and prop will be passed as the property map when instantiating the component. 

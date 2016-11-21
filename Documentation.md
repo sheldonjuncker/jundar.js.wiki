@@ -44,10 +44,7 @@ All you did in this simple example was to create a cat component. The cat compon
 ```javascript
 Cat.prototype.getLayout = function(){
     return(
-        `<span class="cat">
-            I'm a cat. My name is
-            <span>${this.props.name}</span>
-        </span>`
+        `<span class="cat">I'm a cat. My name is ${this.props.name}</span>`
     );
 };
 

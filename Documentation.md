@@ -41,22 +41,12 @@ document.body.appendChild(cat.getElement());
 The text "I'm a cat." should appear in the browser. 
 All you did in this simple example was to create a cat component. The cat component knows what properties it should have and how to render itself based on those properties. In this case, we didn't even use any properties. Next, let's modify our cat class so that we can create cats with different names.
 
-First, let's add the name property to our cat so that we can later get and update the cat's name.
-
 ```javascript
-function Cat(props)
-{
-    ...
-    //The cat's name element
-    this.name = null;
-    ...
-}
-
 Cat.prototype.getLayout = function(){
     return(
         `<span class="cat">
             I'm a cat. My name is
-            <span prop="name">{this.props.name}</span>
+            <span>${this.props.name}</span>
         </span>`
     );
 };

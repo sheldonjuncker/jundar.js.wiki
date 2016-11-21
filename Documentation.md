@@ -9,4 +9,30 @@ Installing jundar.js is really easy. All you have to do is download the jundar.j
 
 jundar.js is somewhat similar to React.js in that it uses class-based components that are initialized from a map of properties and that know how to render themselves. However, jundar.js is not a framework. It doesn't make you use JSX or Babel or anything other than pure JavaScript, although if you wanted to use those tools with jundar.js, you certainly could. 
 
-To show you how simple and powerful jundar.js is, let's 
+To show you how simple and powerful jundar.js is, let's write a few simple components and render them. You'll need to created a blank HTML file and link it with jundar.js. You can use the test.html file as a starter template if you want.
+
+The first thing you'll want to do is to create a simple component class. It will need to inherit from the JundarEl class and will need to provide a method fur getting it's HTML layout. For example:
+
+```javascript
+//The cat component
+function Cat(props)
+{
+    //Assign properties
+    this.props = props;
+
+    //Build the cat object and DOM elements
+    this.build();
+}
+
+//Inherits from JundarEl
+Cat.prototype = Object.create(JundarEl.prototype);
+
+//Provides the HTML layout of a cat
+Cat.prototype.getLayout = function(){
+    return(
+        `<span class="cat">I'm a cat.</span>`
+    );
+};
+
+//Render the cat
+```

@@ -16,8 +16,11 @@ As I've said, **jundar.js** is really small. Currently it is less than 300 lines
 ##Dependencies
 **jundar.js** has no dependencies other than VanillaJS and a browser/precompiler that is compatible with ES6.
 
-##Introduction
+##Issues
+To be honest, I don't know of any issues yet. I'm sure I'll find them as I continue to use the library.
+Also, I don't think that everything is necessarily designed as well as it could be. This library, while quite useful in my opinion, is definitely still a work in progress.
 
+##Introduction
 **jundar.js** is somewhat similar to React.js in that it uses class-based components that are initialized from a map of properties and that know how to render themselves. However, **jundar.js** is not a framework. It doesn't make you use JSX or Babel or anything other than pure JavaScript, although if you wanted to use those tools with **jundar.js**, you certainly could. 
 
 To show you how simple and powerful **jundar.js** is, let's write a few simple components and render them. You'll need to created a blank HTML file and link it with **jundar.js**. You can use the test.html file as a starter template if you want.

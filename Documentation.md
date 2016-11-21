@@ -1,15 +1,15 @@
 #Documentation
 
-jundar.js is a small JavaScript library that is being designed to provide both a lightweight layer of abstraction over DOM elements and a component-based system for creating powerful, and scalable web applications.
+**jundar.js** is a small JavaScript library that is being designed to provide both a lightweight layer of abstraction over DOM elements and a component-based system for creating powerful, and scalable web applications.
 
 ##Installation
-Installing jundar.js is really easy. All you have to do is download the jundar.js file and include it as a script in your web pages. If more people start using the library, I'll take a look into hosting it on a CDN.
+Installing **jundar.js** is really easy. All you have to do is download the **jundar.js** file and include it as a script in your web pages. If more people start using the library, I'll take a look into hosting it on a CDN.
 
 ##Introduction
 
-jundar.js is somewhat similar to React.js in that it uses class-based components that are initialized from a map of properties and that know how to render themselves. However, jundar.js is not a framework. It doesn't make you use JSX or Babel or anything other than pure JavaScript, although if you wanted to use those tools with jundar.js, you certainly could. 
+**jundar.js** is somewhat similar to React.js in that it uses class-based components that are initialized from a map of properties and that know how to render themselves. However, **jundar.js** is not a framework. It doesn't make you use JSX or Babel or anything other than pure JavaScript, although if you wanted to use those tools with **jundar.js**, you certainly could. 
 
-To show you how simple and powerful jundar.js is, let's write a few simple components and render them. You'll need to created a blank HTML file and link it with jundar.js. You can use the test.html file as a starter template if you want.
+To show you how simple and powerful **jundar.js** is, let's write a few simple components and render them. You'll need to created a blank HTML file and link it with **jundar.js**. You can use the test.html file as a starter template if you want.
 
 The first thing you'll want to do is to create a simple component class. It will need to inherit from the JundarEl class and will need to provide a method fur getting it's HTML layout. For example:
 
@@ -52,7 +52,7 @@ Cat.prototype.getLayout = function(){
 let cat = new Cat({name: "Mr. Whiskers"});
 document.body.appendChild(cat.getElement());
 ```
-This is pretty cool, but it doesn't give us a way of modifying a cat's name later on. Changing the value of an object's property won't cause the element to be rerendered. Fortunately, jundar.js provides a way to manipulate DOM elements as object properties. Any HTML element in the object's layout string can have a "prop" attribute which will assign the JundarEl corresponding to that element to the object property whose name is the value of the "prop" attribute.
+This is pretty cool, but it doesn't give us a way of modifying a cat's name later on. Changing the value of an object's property won't cause the element to be rerendered. Fortunately, **jundar.js** provides a way to manipulate DOM elements as object properties. Any HTML element in the object's layout string can have a "prop" attribute which will assign the JundarEl corresponding to that element to the object property whose name is the value of the "prop" attribute.
 
 That sounds complicated, but it's really quite simple. The following example will show how to give the Cat object a "name" property and link that property with the DOM element that contains the cat's name.
 
